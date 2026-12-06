@@ -1,0 +1,69 @@
+# Sanal Ortamlar (Virtual Environments)
+venv/
+.venv/
+env/
+ENV/
+conda-meta/
+
+# Python Önbellek ve Derleme Dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook Geçici Dosyaları
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Veri Setleri ve Büyük Medya Dosyaları (GitHub 100 MB limitine takılmamak için)
+data/
+datasets/
+dataset/
+*.csv
+*.tsv
+*.parquet
+*.h5
+*.hdf5
+*.tfrecord
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Eğitilmiş Model Ağırlıkları ve Checkpoint'ler
+# (Küçük modelleri yüklemek istersen ilgili satırın başına # koyabilirsin)
+runs/
+weights/
+checkpoints/
+logs/
+wandb/
+mlruns/
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.pb
+*.ckpt
+*.safetensors
+*.weights
+
+# Ortam Değişkenleri ve API Anahtarları
+.env
+.env.*
+*.key
+*.pem
+
+# IDE ve İşletim Sistemi Dosyaları (VS Code & Windows)
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+.DS_Store
